@@ -1,4 +1,4 @@
-ICP 2 "Heartbeat Monitor" Using Arduino.
+ICP 3 "Weather Station" Using Arduino.
  
 
 [Youtube Video](https://youtu.be/xVpt-qe9vLY) 
